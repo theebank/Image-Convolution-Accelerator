@@ -1,3 +1,6 @@
+<img width="1573" height="278" alt="image" src="https://github.com/user-attachments/assets/8d72d3a7-26be-413a-babf-5d51008270a3" />
+
+
 # Image Convolution Accelerator for CNNs
 
 A high-performance hardware accelerator designed for image convolution operations in Convolutional Neural Networks (CNNs). This implementation provides an efficient FPGA-based solution for accelerating the computationally intensive convolution operations commonly found in deep learning inference.
